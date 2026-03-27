@@ -1,0 +1,201 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* GERAL */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f6f8;
+  color: #222;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* TOPO */
+.topo {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: linear-gradient(135deg, #0d6efd, #6ea8fe);
+  color: white;
+}
+
+.topo h1 {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+}
+
+.topo p {
+  font-size: clamp(1rem, 2vw, 1.2rem);
+}
+
+/* MENU */
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  background-color: #212529;
+  padding: 1rem;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+/* hamburger fake */
+.menu::before {
+  content: "☰";
+  color: white;
+  font-size: 1.5rem;
+  display: none;
+  cursor: pointer;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  padding: 0.6rem 1rem;
+  background-color: #343a40;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  background-color: #0d6efd;
+}
+
+/* HERO (GRID) */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+  margin-bottom: 3rem;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.hero h2 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.hero-texto,
+.hero-imagem {
+  width: 100%;
+}
+
+/* BOTÃO */
+.hero button {
+  padding: 0.8rem 1.2rem;
+  border: none;
+  background-color: #0d6efd;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background-color: #0b5ed7;
+}
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 14px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* GRID GALERIA */
+.grid-galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1rem;
+}
+
+.box {
+  background: linear-gradient(135deg, #198754, #71dd8a);
+  color: white;
+  font-size: clamp(1.2rem, 3vw, 2rem);
+  font-weight: bold;
+  padding: 3rem;
+  text-align: center;
+  border-radius: 12px;
+}
+
+/* TABELA */
+.tabela-wrapper {
+  overflow-x: auto;
+  background-color: white;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* RODAPÉ */
+.rodape {
+  text-align: center;
+  padding: 1.5rem;
+  background-color: #212529;
+  color: white;
+}
+
+/* ===================== */
+/* BREAKPOINT 768px (novo) */
+/* ===================== */
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .menu {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* ===================== */
+/* BREAKPOINT 600px */
+/* ===================== */
+@media (max-width: 600px) {
+
+  /* ativa hamburger fake */
+  .menu::before {
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+
+  .menu a {
+    display: none;
+  }
+
+  .hero {
+    padding: 1.2rem;
+  }
+
+  .box {
+    padding: 2rem;
+  }
+}
